@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.0.0](https://github.com/NASA-ACROSS/across-server-openapi-python/compare/v1.4.0...v2.0.0) (2026-12-01)
+
+
+### ⚠ BREAKING CHANGES
+
+* upgrade to v2.0.2 ([#36](https://github.com/NASA-ACROSS/across-server-openapi-python/issues/36))
+
+### Features
+
+* upgrade to v2.0.2 ([#36](https://github.com/NASA-ACROSS/across-server-openapi-python/issues/36)) ([2889d53](https://github.com/NASA-ACROSS/across-server-openapi-python/commit/2889d533fe9784f374f69b5a41a436bdfc5f864f))
+
 ## [1.4.0](https://github.com/NASA-ACROSS/across-server-openapi-python/compare/v1.3.0...v1.4.0) (2026-06-15)
 
 
