@@ -1,10 +1,10 @@
 # across.sdk.v1.ObservatoryApi
 
-All URIs are relative to */v1*
+All URIs are relative to */across/api/v1*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**get_observatories**](ObservatoryApi.md#get_observatories) | **GET** /observatory/ | Read observatory(s)
+[**get_observatories**](ObservatoryApi.md#get_observatories) | **GET** /observatory | Read observatory(s)
 [**get_observatory**](ObservatoryApi.md#get_observatory) | **GET** /observatory/{observatory_id} | Read an observatory
 
 
@@ -22,14 +22,13 @@ Read many observatories based on query params
 import across.sdk.v1
 from across.sdk.v1.models.ephemeris_type import EphemerisType
 from across.sdk.v1.models.observatory import Observatory
-from across.sdk.v1.models.observatory_type import ObservatoryType
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 
@@ -40,7 +39,7 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
     name = 'name_example' # str |  (optional)
     type = across.sdk.v1.ObservatoryType() # ObservatoryType |  (optional)
     telescope_name = 'telescope_name_example' # str |  (optional)
-    telescope_id = 'telescope_id_example' # str |  (optional)
+    telescope_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID |  (optional)
     ephemeris_type = [across.sdk.v1.EphemerisType()] # List[EphemerisType] |  (optional)
     created_on = '2013-10-20T19:20:30+01:00' # datetime |  (optional)
 
@@ -63,7 +62,7 @@ Name | Type | Description  | Notes
  **name** | **str**|  | [optional] 
  **type** | [**ObservatoryType**](.md)|  | [optional] 
  **telescope_name** | **str**|  | [optional] 
- **telescope_id** | **str**|  | [optional] 
+ **telescope_id** | **UUID**|  | [optional] 
  **ephemeris_type** | [**List[EphemerisType]**](EphemerisType.md)|  | [optional] 
  **created_on** | **datetime**|  | [optional] 
 
@@ -106,10 +105,10 @@ from across.sdk.v1.models.observatory import Observatory
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 
@@ -117,7 +116,7 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.ObservatoryApi(api_client)
-    observatory_id = 'observatory_id_example' # str | 
+    observatory_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
 
     try:
         # Read an observatory
@@ -135,7 +134,7 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **observatory_id** | **str**|  | 
+ **observatory_id** | **UUID**|  | 
 
 ### Return type
 

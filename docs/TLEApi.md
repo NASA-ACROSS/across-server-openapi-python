@@ -1,10 +1,10 @@
 # across.sdk.v1.TLEApi
 
-All URIs are relative to */v1*
+All URIs are relative to */across/api/v1*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**create_tle**](TLEApi.md#create_tle) | **POST** /tle/ | Create a TLE
+[**create_tle**](TLEApi.md#create_tle) | **POST** /tle | Create a TLE
 
 
 # **create_tle**
@@ -25,10 +25,10 @@ from across.sdk.v1.models.tle_create import TLECreate
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters

@@ -1,15 +1,15 @@
 # across.sdk.v1.ToolsApi
 
-All URIs are relative to */v1*
+All URIs are relative to */across/api/v1*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**calculate_joint_windows_tools_visibility_calculator_windows_get**](ToolsApi.md#calculate_joint_windows_tools_visibility_calculator_windows_get) | **GET** /tools/visibility-calculator/windows/ | Calculated Joint Visibility Windows
-[**calculate_joint_windows_tools_visibility_calculator_windows_get_0**](ToolsApi.md#calculate_joint_windows_tools_visibility_calculator_windows_get_0) | **GET** /tools/visibility-calculator/windows/ | Calculated Joint Visibility Windows
+[**calculate_joint_windows_tools_visibility_calculator_windows_get**](ToolsApi.md#calculate_joint_windows_tools_visibility_calculator_windows_get) | **GET** /tools/visibility-calculator/windows | Calculated Joint Visibility Windows
+[**calculate_joint_windows_tools_visibility_calculator_windows_get_0**](ToolsApi.md#calculate_joint_windows_tools_visibility_calculator_windows_get_0) | **GET** /tools/visibility-calculator/windows | Calculated Joint Visibility Windows
 [**calculate_windows_tools_visibility_calculator_windows_instrument_id_get**](ToolsApi.md#calculate_windows_tools_visibility_calculator_windows_instrument_id_get) | **GET** /tools/visibility-calculator/windows/{instrument_id} | Calculated Visibility Windows
 [**calculate_windows_tools_visibility_calculator_windows_instrument_id_get_0**](ToolsApi.md#calculate_windows_tools_visibility_calculator_windows_instrument_id_get_0) | **GET** /tools/visibility-calculator/windows/{instrument_id} | Calculated Visibility Windows
-[**resolve_tools_resolve_object_get**](ToolsApi.md#resolve_tools_resolve_object_get) | **GET** /tools/resolve-object/ | Resolve an object name
-[**resolve_tools_resolve_object_get_0**](ToolsApi.md#resolve_tools_resolve_object_get_0) | **GET** /tools/resolve-object/ | Resolve an object name
+[**resolve_tools_resolve_object_get**](ToolsApi.md#resolve_tools_resolve_object_get) | **GET** /tools/resolve-object | Resolve an object name
+[**resolve_tools_resolve_object_get_0**](ToolsApi.md#resolve_tools_resolve_object_get_0) | **GET** /tools/resolve-object | Resolve an object name
 
 
 # **calculate_joint_windows_tools_visibility_calculator_windows_get**
@@ -20,6 +20,8 @@ Calculated Joint Visibility Windows
 Calculate joint visibility windows between instruments for a given observation coordinate 
 
  Use GET /telescope/ to retrieve a list of telescopes and their associated instruments 
+
+ **NOTICE**: These visibility windows are calculated based on publicly available ephemerides and observatory constraints. As a result, they are rough estimates and will not perfectly reflect the target visibility for each observatory. For detailed visibility windows, we recommend visiting the observatory website or requesting information from the individual science teams. 
 
  WARNING: This is a long running process and is liable to timeout after a strict 60 second execution limit 
 
@@ -34,10 +36,10 @@ from across.sdk.v1.models.joint_visibility_result import JointVisibilityResult
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 
@@ -49,7 +51,7 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
     dec = 3.4 # float | 
     date_range_begin = '2013-10-20T19:20:30+01:00' # datetime | 
     date_range_end = '2013-10-20T19:20:30+01:00' # datetime | 
-    instrument_ids = ['instrument_ids_example'] # List[Optional[str]] | 
+    instrument_ids = None # List[Optional[UUID]] | 
     hi_res = True # bool |  (optional) (default to True)
     min_visibility_duration = 0 # int |  (optional) (default to 0)
 
@@ -73,7 +75,7 @@ Name | Type | Description  | Notes
  **dec** | **float**|  | 
  **date_range_begin** | **datetime**|  | 
  **date_range_end** | **datetime**|  | 
- **instrument_ids** | [**List[Optional[str]]**](str.md)|  | 
+ **instrument_ids** | [**List[Optional[UUID]]**](UUID.md)|  | 
  **hi_res** | **bool**|  | [optional] [default to True]
  **min_visibility_duration** | **int**|  | [optional] [default to 0]
 
@@ -109,6 +111,8 @@ Calculate joint visibility windows between instruments for a given observation c
 
  Use GET /telescope/ to retrieve a list of telescopes and their associated instruments 
 
+ **NOTICE**: These visibility windows are calculated based on publicly available ephemerides and observatory constraints. As a result, they are rough estimates and will not perfectly reflect the target visibility for each observatory. For detailed visibility windows, we recommend visiting the observatory website or requesting information from the individual science teams. 
+
  WARNING: This is a long running process and is liable to timeout after a strict 60 second execution limit 
 
  If you experience issues retrieving results, please scope your date range to be a smaller window or set `hi_res` to `false`
@@ -122,10 +126,10 @@ from across.sdk.v1.models.joint_visibility_result import JointVisibilityResult
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 
@@ -137,7 +141,7 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
     dec = 3.4 # float | 
     date_range_begin = '2013-10-20T19:20:30+01:00' # datetime | 
     date_range_end = '2013-10-20T19:20:30+01:00' # datetime | 
-    instrument_ids = ['instrument_ids_example'] # List[Optional[str]] | 
+    instrument_ids = None # List[Optional[UUID]] | 
     hi_res = True # bool |  (optional) (default to True)
     min_visibility_duration = 0 # int |  (optional) (default to 0)
 
@@ -161,7 +165,7 @@ Name | Type | Description  | Notes
  **dec** | **float**|  | 
  **date_range_begin** | **datetime**|  | 
  **date_range_end** | **datetime**|  | 
- **instrument_ids** | [**List[Optional[str]]**](str.md)|  | 
+ **instrument_ids** | [**List[Optional[UUID]]**](UUID.md)|  | 
  **hi_res** | **bool**|  | [optional] [default to True]
  **min_visibility_duration** | **int**|  | [optional] [default to 0]
 
@@ -197,6 +201,8 @@ Calculate visibility windows of an instrument for a given observation coordinate
 
  Use GET /telescope/ to retrieve a list of telescopes and their associated instruments 
 
+ **NOTICE**: These visibility windows are calculated based on publicly available ephemerides and observatory constraints. As a result, they are rough estimates and will not perfectly reflect the target visibility for each observatory. For detailed visibility windows, we recommend visiting the observatory website or requesting information from the individual science teams. 
+
  WARNING: This is a long running process and is liable to timeout after a strict 60 second execution limit 
 
  If you experience issues retrieving results, please scope your date range to be a smaller window or set `hi_res` to `false`
@@ -210,10 +216,10 @@ from across.sdk.v1.models.visibility_result import VisibilityResult
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 
@@ -221,7 +227,7 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.ToolsApi(api_client)
-    instrument_id = 'instrument_id_example' # str | 
+    instrument_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
     ra = 3.4 # float | 
     dec = 3.4 # float | 
     date_range_begin = '2013-10-20T19:20:30+01:00' # datetime | 
@@ -245,7 +251,7 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **instrument_id** | **str**|  | 
+ **instrument_id** | **UUID**|  | 
  **ra** | **float**|  | 
  **dec** | **float**|  | 
  **date_range_begin** | **datetime**|  | 
@@ -285,6 +291,8 @@ Calculate visibility windows of an instrument for a given observation coordinate
 
  Use GET /telescope/ to retrieve a list of telescopes and their associated instruments 
 
+ **NOTICE**: These visibility windows are calculated based on publicly available ephemerides and observatory constraints. As a result, they are rough estimates and will not perfectly reflect the target visibility for each observatory. For detailed visibility windows, we recommend visiting the observatory website or requesting information from the individual science teams. 
+
  WARNING: This is a long running process and is liable to timeout after a strict 60 second execution limit 
 
  If you experience issues retrieving results, please scope your date range to be a smaller window or set `hi_res` to `false`
@@ -298,10 +306,10 @@ from across.sdk.v1.models.visibility_result import VisibilityResult
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 
@@ -309,7 +317,7 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.ToolsApi(api_client)
-    instrument_id = 'instrument_id_example' # str | 
+    instrument_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
     ra = 3.4 # float | 
     dec = 3.4 # float | 
     date_range_begin = '2013-10-20T19:20:30+01:00' # datetime | 
@@ -333,7 +341,7 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **instrument_id** | **str**|  | 
+ **instrument_id** | **UUID**|  | 
  **ra** | **float**|  | 
  **dec** | **float**|  | 
  **date_range_begin** | **datetime**|  | 
@@ -380,10 +388,10 @@ from across.sdk.v1.models.name_resolver import NameResolver
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 
@@ -450,10 +458,10 @@ from across.sdk.v1.models.name_resolver import NameResolver
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 

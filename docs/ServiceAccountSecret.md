@@ -5,7 +5,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** |  | 
+**id** | **UUID** |  | 
 **expiration** | **datetime** |  | 
 **expiration_duration** | **int** |  | 
 **secret_key** | **str** |  | 

@@ -5,7 +5,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** |  | 
+**id** | **UUID** |  | 
 **name** | **str** |  | 
 **permissions** | [**List[Permission]**](Permission.md) |  | 
 **group** | [**GroupBase**](GroupBase.md) |  | 

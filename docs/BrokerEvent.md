@@ -6,7 +6,7 @@ A Pydantic model class representing a BrokerEvent in the ACROSS system.  Paramet
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** |  | 
+**id** | **UUID** |  | 
 **event_datetime** | **datetime** |  | 
 **type** | [**BrokerEventType**](BrokerEventType.md) |  | 
 **name** | **str** |  | 

@@ -6,7 +6,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **name** | **str** |  | 
-**permission_ids** | **List[str]** |  | 
+**permission_ids** | **List[UUID]** |  | 
 
 ## Example
 

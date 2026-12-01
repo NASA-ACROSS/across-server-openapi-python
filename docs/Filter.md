@@ -6,7 +6,7 @@ A Pydantic model class representing a created Filter  Notes ----- Inherits from 
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** |  | 
+**id** | **UUID** |  | 
 **created_on** | **datetime** |  | 
 **name** | **str** |  | 
 **peak_wavelength** | **float** |  | 
@@ -17,7 +17,7 @@ Name | Type | Description | Notes
 **sensitivity_depth** | **float** |  | 
 **sensitivity_time_seconds** | **float** |  | 
 **reference_url** | **str** |  | 
-**instrument_id** | **str** |  | 
+**instrument_id** | **UUID** |  | 
 
 ## Example
 

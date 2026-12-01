@@ -5,7 +5,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**instrument_id** | **str** |  | 
+**instrument_id** | **UUID** |  | 
 **object_name** | **str** |  | 
 **pointing_position** | [**Coordinate**](Coordinate.md) |  | [optional] 
 **date_range** | [**DateRange**](DateRange.md) |  | 
@@ -28,10 +28,10 @@ Name | Type | Description | Notes
 **category** | [**IVOAObsCategory**](IVOAObsCategory.md) |  | [optional] 
 **priority** | **int** |  | [optional] 
 **tracking_type** | [**IVOAObsTrackingType**](IVOAObsTrackingType.md) |  | [optional] 
-**id** | **str** |  | 
-**schedule_id** | **str** |  | 
+**id** | **UUID** |  | 
+**schedule_id** | **UUID** |  | 
 **created_on** | **datetime** |  | 
-**created_by_id** | **str** |  | [optional] 
+**created_by_id** | **UUID** |  | [optional] 
 **footprint** | [**List[ObservationFootprint]**](ObservationFootprint.md) |  | [optional] [default to []]
 
 ## Example

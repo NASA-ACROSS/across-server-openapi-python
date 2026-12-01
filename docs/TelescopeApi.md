@@ -1,11 +1,11 @@
 # across.sdk.v1.TelescopeApi
 
-All URIs are relative to */v1*
+All URIs are relative to */across/api/v1*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
 [**get_telescope**](TelescopeApi.md#get_telescope) | **GET** /telescope/{telescope_id} | Read an telescope
-[**get_telescopes**](TelescopeApi.md#get_telescopes) | **GET** /telescope/ | Read telescopes(s)
+[**get_telescopes**](TelescopeApi.md#get_telescopes) | **GET** /telescope | Read telescopes(s)
 
 
 # **get_telescope**
@@ -24,10 +24,10 @@ from across.sdk.v1.models.telescope import Telescope
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 
@@ -35,7 +35,7 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.TelescopeApi(api_client)
-    telescope_id = 'telescope_id_example' # str | 
+    telescope_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
 
     try:
         # Read an telescope
@@ -53,7 +53,7 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **telescope_id** | **str**|  | 
+ **telescope_id** | **UUID**|  | 
 
 ### Return type
 
@@ -94,10 +94,10 @@ from across.sdk.v1.models.telescope import Telescope
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 
@@ -106,9 +106,9 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.TelescopeApi(api_client)
     name = 'name_example' # str |  (optional)
-    observatory_id = 'observatory_id_example' # str |  (optional)
+    observatory_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID |  (optional)
     observatory_name = 'observatory_name_example' # str |  (optional)
-    instrument_id = 'instrument_id_example' # str |  (optional)
+    instrument_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID |  (optional)
     instrument_name = 'instrument_name_example' # str |  (optional)
     created_on = '2013-10-20T19:20:30+01:00' # datetime |  (optional)
     include_filters = False # bool |  (optional) (default to False)
@@ -131,9 +131,9 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **name** | **str**|  | [optional] 
- **observatory_id** | **str**|  | [optional] 
+ **observatory_id** | **UUID**|  | [optional] 
  **observatory_name** | **str**|  | [optional] 
- **instrument_id** | **str**|  | [optional] 
+ **instrument_id** | **UUID**|  | [optional] 
  **instrument_name** | **str**|  | [optional] 
  **created_on** | **datetime**|  | [optional] 
  **include_filters** | **bool**|  | [optional] [default to False]

@@ -7,8 +7,8 @@ A Pydantic model class representing a created ObservationFootprint  Notes ----- 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **polygon** | [**List[Point]**](Point.md) |  | 
-**id** | **str** |  | 
-**observation_id** | **str** |  | 
+**id** | **UUID** |  | 
+**observation_id** | **UUID** |  | 
 
 ## Example
 

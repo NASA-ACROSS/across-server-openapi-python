@@ -7,7 +7,7 @@ A Pydantic model class representing bulk schedule creation  Parameters ---------
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **schedules** | [**List[ScheduleCreate]**](ScheduleCreate.md) |  | 
-**telescope_id** | **str** |  | 
+**telescope_id** | **UUID** |  | 
 
 ## Example
 

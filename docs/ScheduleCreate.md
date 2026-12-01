@@ -6,7 +6,7 @@ A Pydantic model class representing the a schedule to be created in the database
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**telescope_id** | **str** |  | 
+**telescope_id** | **UUID** |  | 
 **name** | **str** |  | 
 **date_range** | [**DateRange**](DateRange.md) |  | 
 **status** | [**ScheduleStatus**](ScheduleStatus.md) |  | 

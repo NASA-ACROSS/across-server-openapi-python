@@ -1,13 +1,13 @@
 # across.sdk.v1.ServiceAccountApi
 
-All URIs are relative to */v1*
+All URIs are relative to */across/api/v1*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
 [**assign_to_service_account**](ServiceAccountApi.md#assign_to_service_account) | **POST** /user/{user_id}/service-account/{service_account_id}/group-role/{group_role_id} | Assign group role
-[**create_user_service_account**](ServiceAccountApi.md#create_user_service_account) | **POST** /user/{user_id}/service-account/ | Create a service account
+[**create_user_service_account**](ServiceAccountApi.md#create_user_service_account) | **POST** /user/{user_id}/service-account | Create a service account
 [**delete_user_service_account**](ServiceAccountApi.md#delete_user_service_account) | **DELETE** /user/{user_id}/service-account/{service_account_id} | Delete a service_account
-[**get_service_accounts**](ServiceAccountApi.md#get_service_accounts) | **GET** /user/{user_id}/service-account/ | Read service accounts
+[**get_service_accounts**](ServiceAccountApi.md#get_service_accounts) | **GET** /user/{user_id}/service-account | Read service accounts
 [**get_user_service_account**](ServiceAccountApi.md#get_user_service_account) | **GET** /user/{user_id}/service-account/{service_account_id} | Read a service account
 [**remove_from_service_account**](ServiceAccountApi.md#remove_from_service_account) | **DELETE** /user/{user_id}/service-account/{service_account_id}/group-role/{group_role_id} | Remove group role
 [**update_user_service_account**](ServiceAccountApi.md#update_user_service_account) | **PATCH** /user/{user_id}/service-account/{service_account_id} | Update a service account
@@ -31,10 +31,10 @@ from across.sdk.v1.models.across_server_routes_v1_user_service_account_schemas_s
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -51,9 +51,9 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.ServiceAccountApi(api_client)
-    service_account_id = 'service_account_id_example' # str | 
-    group_role_id = 'group_role_id_example' # str | 
-    user_id = 'user_id_example' # str | 
+    service_account_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
+    group_role_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
+    user_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
 
     try:
         # Assign group role
@@ -71,9 +71,9 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **service_account_id** | **str**|  | 
- **group_role_id** | **str**|  | 
- **user_id** | **str**|  | 
+ **service_account_id** | **UUID**|  | 
+ **group_role_id** | **UUID**|  | 
+ **user_id** | **UUID**|  | 
 
 ### Return type
 
@@ -116,10 +116,10 @@ from across.sdk.v1.models.service_account_secret import ServiceAccountSecret
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -136,7 +136,7 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.ServiceAccountApi(api_client)
-    user_id = 'user_id_example' # str | 
+    user_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
     service_account_create = across.sdk.v1.ServiceAccountCreate() # ServiceAccountCreate | 
 
     try:
@@ -155,7 +155,7 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **user_id** | **str**|  | 
+ **user_id** | **UUID**|  | 
  **service_account_create** | [**ServiceAccountCreate**](ServiceAccountCreate.md)|  | 
 
 ### Return type
@@ -197,10 +197,10 @@ import across.sdk.v1
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -217,8 +217,8 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.ServiceAccountApi(api_client)
-    service_account_id = 'service_account_id_example' # str | 
-    user_id = 'user_id_example' # str | 
+    service_account_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
+    user_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
 
     try:
         # Delete a service_account
@@ -234,8 +234,8 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **service_account_id** | **str**|  | 
- **user_id** | **str**|  | 
+ **service_account_id** | **UUID**|  | 
+ **user_id** | **UUID**|  | 
 
 ### Return type
 
@@ -277,10 +277,10 @@ from across.sdk.v1.models.across_server_routes_v1_user_service_account_schemas_s
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -297,7 +297,7 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.ServiceAccountApi(api_client)
-    user_id = 'user_id_example' # str | 
+    user_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
 
     try:
         # Read service accounts
@@ -315,7 +315,7 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **user_id** | **str**|  | 
+ **user_id** | **UUID**|  | 
 
 ### Return type
 
@@ -357,10 +357,10 @@ from across.sdk.v1.models.across_server_routes_v1_user_service_account_schemas_s
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -377,8 +377,8 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.ServiceAccountApi(api_client)
-    service_account_id = 'service_account_id_example' # str | 
-    user_id = 'user_id_example' # str | 
+    service_account_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
+    user_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
 
     try:
         # Read a service account
@@ -396,8 +396,8 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **service_account_id** | **str**|  | 
- **user_id** | **str**|  | 
+ **service_account_id** | **UUID**|  | 
+ **user_id** | **UUID**|  | 
 
 ### Return type
 
@@ -439,10 +439,10 @@ from across.sdk.v1.models.across_server_routes_v1_user_service_account_schemas_s
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -459,9 +459,9 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.ServiceAccountApi(api_client)
-    service_account_id = 'service_account_id_example' # str | 
-    group_role_id = 'group_role_id_example' # str | 
-    user_id = 'user_id_example' # str | 
+    service_account_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
+    group_role_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
+    user_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
 
     try:
         # Remove group role
@@ -479,9 +479,9 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **service_account_id** | **str**|  | 
- **group_role_id** | **str**|  | 
- **user_id** | **str**|  | 
+ **service_account_id** | **UUID**|  | 
+ **group_role_id** | **UUID**|  | 
+ **user_id** | **UUID**|  | 
 
 ### Return type
 
@@ -524,10 +524,10 @@ from across.sdk.v1.models.service_account_update import ServiceAccountUpdate
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -544,8 +544,8 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.ServiceAccountApi(api_client)
-    service_account_id = 'service_account_id_example' # str | 
-    user_id = 'user_id_example' # str | 
+    service_account_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
+    user_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
     service_account_update = across.sdk.v1.ServiceAccountUpdate() # ServiceAccountUpdate | 
 
     try:
@@ -564,8 +564,8 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **service_account_id** | **str**|  | 
- **user_id** | **str**|  | 
+ **service_account_id** | **UUID**|  | 
+ **user_id** | **UUID**|  | 
  **service_account_update** | [**ServiceAccountUpdate**](ServiceAccountUpdate.md)|  | 
 
 ### Return type
@@ -608,10 +608,10 @@ from across.sdk.v1.models.across_server_routes_v1_user_service_account_schemas_s
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -628,8 +628,8 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.ServiceAccountApi(api_client)
-    service_account_id = 'service_account_id_example' # str | 
-    user_id = 'user_id_example' # str | 
+    service_account_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
+    user_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
 
     try:
         # Rotate a service account key
@@ -647,8 +647,8 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **service_account_id** | **str**|  | 
- **user_id** | **str**|  | 
+ **service_account_id** | **UUID**|  | 
+ **user_id** | **UUID**|  | 
 
 ### Return type
 

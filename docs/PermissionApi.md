@@ -1,10 +1,10 @@
 # across.sdk.v1.PermissionApi
 
-All URIs are relative to */v1*
+All URIs are relative to */across/api/v1*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**get_permissions**](PermissionApi.md#get_permissions) | **GET** /permission/ | Read permissions
+[**get_permissions**](PermissionApi.md#get_permissions) | **GET** /permission | Read permissions
 
 
 # **get_permissions**
@@ -23,10 +23,10 @@ from across.sdk.v1.models.permission import Permission
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 

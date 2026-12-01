@@ -7,9 +7,10 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **name** | **str** |  | 
 **permissions** | [**List[Permission]**](Permission.md) |  | 
-**id** | **str** |  | 
+**id** | **UUID** |  | 
+**group** | [**AcrossServerRoutesV1GroupRoleSchemasGroup**](AcrossServerRoutesV1GroupRoleSchemasGroup.md) |  | 
 **users** | [**List[AcrossServerRoutesV1GroupRoleSchemasUser]**](AcrossServerRoutesV1GroupRoleSchemasUser.md) |  | 
-**service_accounts** | [**List[ServiceAccount]**](ServiceAccount.md) |  | 
+**service_accounts** | [**List[AcrossServerRoutesV1GroupRoleSchemasServiceAccount]**](AcrossServerRoutesV1GroupRoleSchemasServiceAccount.md) |  | 
 
 ## Example
 

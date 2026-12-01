@@ -1,15 +1,14 @@
 # across.sdk.v1.UserApi
 
-All URIs are relative to */v1*
+All URIs are relative to */across/api/v1*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
 [**accept_invite**](UserApi.md#accept_invite) | **PATCH** /user/{user_id}/invite/{invite_id} | Accept a group invitation
-[**create_user**](UserApi.md#create_user) | **POST** /user/ | Create a user
+[**create_user**](UserApi.md#create_user) | **POST** /user | Create a user
 [**decline_invite**](UserApi.md#decline_invite) | **DELETE** /user/{user_id}/invite/{invite_id} | Decline a group invitation
 [**delete_user**](UserApi.md#delete_user) | **DELETE** /user/{user_id} | Deactivate a user
 [**get_group_invites**](UserApi.md#get_group_invites) | **GET** /user/{user_id}/invite | Read a user&#39;s group invites
-[**get_many_user_get**](UserApi.md#get_many_user_get) | **GET** /user/ | Read users
 [**get_user**](UserApi.md#get_user) | **GET** /user/{user_id} | Read a user
 [**leave_group**](UserApi.md#leave_group) | **DELETE** /user/{user_id}/group/{group_id} | Leave a group
 [**update_user**](UserApi.md#update_user) | **PATCH** /user/{user_id} | Update a user
@@ -31,10 +30,10 @@ import across.sdk.v1
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -51,8 +50,8 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.UserApi(api_client)
-    user_id = 'user_id_example' # str | 
-    invite_id = 'invite_id_example' # str | 
+    user_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
+    invite_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
 
     try:
         # Accept a group invitation
@@ -68,8 +67,8 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **user_id** | **str**|  | 
- **invite_id** | **str**|  | 
+ **user_id** | **UUID**|  | 
+ **invite_id** | **UUID**|  | 
 
 ### Return type
 
@@ -111,10 +110,10 @@ from across.sdk.v1.models.user_create import UserCreate
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -190,10 +189,10 @@ import across.sdk.v1
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -210,8 +209,8 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.UserApi(api_client)
-    user_id = 'user_id_example' # str | 
-    invite_id = 'invite_id_example' # str | 
+    user_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
+    invite_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
 
     try:
         # Decline a group invitation
@@ -227,8 +226,8 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **user_id** | **str**|  | 
- **invite_id** | **str**|  | 
+ **user_id** | **UUID**|  | 
+ **invite_id** | **UUID**|  | 
 
 ### Return type
 
@@ -254,7 +253,7 @@ void (empty response body)
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **delete_user**
-> User delete_user(user_id)
+> AcrossServerRoutesV1UserSchemasUser delete_user(user_id)
 
 Deactivate a user
 
@@ -266,14 +265,14 @@ Deactivate a user in the ACROSS system. This will also deactivate all associated
 
 ```python
 import across.sdk.v1
-from across.sdk.v1.models.user import User
+from across.sdk.v1.models.across_server_routes_v1_user_schemas_user import AcrossServerRoutesV1UserSchemasUser
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -290,7 +289,7 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.UserApi(api_client)
-    user_id = 'user_id_example' # str | 
+    user_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
 
     try:
         # Deactivate a user
@@ -308,11 +307,11 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **user_id** | **str**|  | 
+ **user_id** | **UUID**|  | 
 
 ### Return type
 
-[**User**](User.md)
+[**AcrossServerRoutesV1UserSchemasUser**](AcrossServerRoutesV1UserSchemasUser.md)
 
 ### Authorization
 
@@ -350,10 +349,10 @@ from across.sdk.v1.models.across_server_routes_v1_user_schemas_group_invite impo
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -370,7 +369,7 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.UserApi(api_client)
-    user_id = 'user_id_example' # str | 
+    user_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
 
     try:
         # Read a user's group invites
@@ -388,7 +387,7 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **user_id** | **str**|  | 
+ **user_id** | **UUID**|  | 
 
 ### Return type
 
@@ -413,73 +412,8 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **get_many_user_get**
-> List[User] get_many_user_get()
-
-Read users
-
-Read many users
-
-### Example
-
-
-```python
-import across.sdk.v1
-from across.sdk.v1.models.user import User
-from across.sdk.v1.rest import ApiException
-from pprint import pprint
-
-# Defining the host is optional and defaults to /v1
-# See configuration.py for a list of all supported configuration parameters.
-configuration = across.sdk.v1.Configuration(
-    host = "/v1"
-)
-
-
-# Enter a context with an instance of the API client
-with across.sdk.v1.ApiClient(configuration) as api_client:
-    # Create an instance of the API class
-    api_instance = across.sdk.v1.UserApi(api_client)
-
-    try:
-        # Read users
-        api_response = api_instance.get_many_user_get()
-        print("The response of UserApi->get_many_user_get:\n")
-        pprint(api_response)
-    except Exception as e:
-        print("Exception when calling UserApi->get_many_user_get: %s\n" % e)
-```
-
-
-
-### Parameters
-
-This endpoint does not need any parameter.
-
-### Return type
-
-[**List[User]**](User.md)
-
-### Authorization
-
-No authorization required
-
-### HTTP request headers
-
- - **Content-Type**: Not defined
- - **Accept**: application/json
-
-### HTTP response details
-
-| Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Successful Response |  -  |
-**404** | The user does not exist. |  -  |
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
 # **get_user**
-> User get_user(user_id)
+> AcrossServerRoutesV1UserSchemasUser get_user(user_id)
 
 Read a user
 
@@ -491,14 +425,14 @@ Read a user by a user ID.
 
 ```python
 import across.sdk.v1
-from across.sdk.v1.models.user import User
+from across.sdk.v1.models.across_server_routes_v1_user_schemas_user import AcrossServerRoutesV1UserSchemasUser
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -515,7 +449,7 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.UserApi(api_client)
-    user_id = 'user_id_example' # str | 
+    user_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
 
     try:
         # Read a user
@@ -533,11 +467,11 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **user_id** | **str**|  | 
+ **user_id** | **UUID**|  | 
 
 ### Return type
 
-[**User**](User.md)
+[**AcrossServerRoutesV1UserSchemasUser**](AcrossServerRoutesV1UserSchemasUser.md)
 
 ### Authorization
 
@@ -574,10 +508,10 @@ import across.sdk.v1
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -594,8 +528,8 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.UserApi(api_client)
-    user_id = 'user_id_example' # str | 
-    group_id = 'group_id_example' # str | 
+    user_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
+    group_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
 
     try:
         # Leave a group
@@ -611,8 +545,8 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **user_id** | **str**|  | 
- **group_id** | **str**|  | 
+ **user_id** | **UUID**|  | 
+ **group_id** | **UUID**|  | 
 
 ### Return type
 
@@ -638,7 +572,7 @@ void (empty response body)
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **update_user**
-> User update_user(user_id, user_update)
+> AcrossServerRoutesV1UserSchemasUser update_user(user_id, user_update)
 
 Update a user
 
@@ -650,15 +584,15 @@ Update a user's information for the allowed properties.
 
 ```python
 import across.sdk.v1
-from across.sdk.v1.models.user import User
+from across.sdk.v1.models.across_server_routes_v1_user_schemas_user import AcrossServerRoutesV1UserSchemasUser
 from across.sdk.v1.models.user_update import UserUpdate
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -675,7 +609,7 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.UserApi(api_client)
-    user_id = 'user_id_example' # str | 
+    user_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
     user_update = across.sdk.v1.UserUpdate() # UserUpdate | 
 
     try:
@@ -694,12 +628,12 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **user_id** | **str**|  | 
+ **user_id** | **UUID**|  | 
  **user_update** | [**UserUpdate**](UserUpdate.md)|  | 
 
 ### Return type
 
-[**User**](User.md)
+[**AcrossServerRoutesV1UserSchemasUser**](AcrossServerRoutesV1UserSchemasUser.md)
 
 ### Authorization
 

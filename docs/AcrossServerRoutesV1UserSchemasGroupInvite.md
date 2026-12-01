@@ -5,7 +5,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** |  | 
+**id** | **UUID** |  | 
 **group** | [**GroupInviteGroupDetails**](GroupInviteGroupDetails.md) |  | 
 **sender** | [**UserInfo**](UserInfo.md) |  | 
 

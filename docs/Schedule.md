@@ -6,17 +6,17 @@ A Pydantic model class representing a created observing schedule for a telescope
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**telescope_id** | **str** |  | 
+**telescope_id** | **UUID** |  | 
 **name** | **str** |  | 
 **date_range** | [**DateRange**](DateRange.md) |  | 
 **status** | [**ScheduleStatus**](ScheduleStatus.md) |  | 
 **external_id** | **str** |  | [optional] 
 **fidelity** | [**ScheduleFidelity**](ScheduleFidelity.md) |  | [optional] 
-**id** | **str** |  | 
+**id** | **UUID** |  | 
 **observations** | [**List[Observation]**](Observation.md) |  | 
 **observation_count** | **int** |  | 
 **created_on** | **datetime** |  | 
-**created_by_id** | **str** |  | 
+**created_by_id** | **UUID** |  | 
 **checksum** | **str** |  | [optional] [default to '']
 
 ## Example
