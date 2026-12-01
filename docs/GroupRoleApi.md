@@ -1,6 +1,6 @@
 # across.sdk.v1.GroupRoleApi
 
-All URIs are relative to */v1*
+All URIs are relative to */across/api/v1*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
@@ -29,10 +29,10 @@ import across.sdk.v1
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -49,9 +49,9 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.GroupRoleApi(api_client)
-    group_role_id = 'group_role_id_example' # str | 
-    group_id = 'group_id_example' # str | 
-    user_id = 'user_id_example' # str | 
+    group_role_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
+    group_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
+    user_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
 
     try:
         # Assign a group role to a user
@@ -67,9 +67,9 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **group_role_id** | **str**|  | 
- **group_id** | **str**|  | 
- **user_id** | **str**|  | 
+ **group_role_id** | **UUID**|  | 
+ **group_id** | **UUID**|  | 
+ **user_id** | **UUID**|  | 
 
 ### Return type
 
@@ -112,10 +112,10 @@ from across.sdk.v1.models.group_role_read import GroupRoleRead
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -132,7 +132,7 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.GroupRoleApi(api_client)
-    group_id = 'group_id_example' # str | 
+    group_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
     group_role_create = across.sdk.v1.GroupRoleCreate() # GroupRoleCreate | 
 
     try:
@@ -151,7 +151,7 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **group_id** | **str**|  | 
+ **group_id** | **UUID**|  | 
  **group_role_create** | [**GroupRoleCreate**](GroupRoleCreate.md)|  | 
 
 ### Return type
@@ -193,10 +193,10 @@ import across.sdk.v1
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -213,8 +213,8 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.GroupRoleApi(api_client)
-    group_id = 'group_id_example' # str | 
-    group_role_id = 'group_role_id_example' # str | 
+    group_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
+    group_role_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
 
     try:
         # Delete a group role
@@ -230,8 +230,8 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **group_id** | **str**|  | 
- **group_role_id** | **str**|  | 
+ **group_id** | **UUID**|  | 
+ **group_role_id** | **UUID**|  | 
 
 ### Return type
 
@@ -257,7 +257,7 @@ void (empty response body)
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **get_group_role**
-> GroupRole get_group_role(group_id, group_role_id)
+> AcrossServerRoutesV1GroupRoleSchemasGroupRole get_group_role(group_id, group_role_id)
 
 Read a group role
 
@@ -269,14 +269,14 @@ Read a group role by role ID.
 
 ```python
 import across.sdk.v1
-from across.sdk.v1.models.group_role import GroupRole
+from across.sdk.v1.models.across_server_routes_v1_group_role_schemas_group_role import AcrossServerRoutesV1GroupRoleSchemasGroupRole
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -293,8 +293,8 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.GroupRoleApi(api_client)
-    group_id = 'group_id_example' # str | 
-    group_role_id = 'group_role_id_example' # str | 
+    group_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
+    group_role_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
 
     try:
         # Read a group role
@@ -312,12 +312,12 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **group_id** | **str**|  | 
- **group_role_id** | **str**|  | 
+ **group_id** | **UUID**|  | 
+ **group_role_id** | **UUID**|  | 
 
 ### Return type
 
-[**GroupRole**](GroupRole.md)
+[**AcrossServerRoutesV1GroupRoleSchemasGroupRole**](AcrossServerRoutesV1GroupRoleSchemasGroupRole.md)
 
 ### Authorization
 
@@ -355,10 +355,10 @@ from across.sdk.v1.models.group_role_read import GroupRoleRead
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -375,7 +375,7 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.GroupRoleApi(api_client)
-    group_id = 'group_id_example' # str | 
+    group_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
 
     try:
         # Read group roles
@@ -393,7 +393,7 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **group_id** | **str**|  | 
+ **group_id** | **UUID**|  | 
 
 ### Return type
 
@@ -434,10 +434,10 @@ import across.sdk.v1
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -454,9 +454,9 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.GroupRoleApi(api_client)
-    group_role_id = 'group_role_id_example' # str | 
-    group_id = 'group_id_example' # str | 
-    user_id = 'user_id_example' # str | 
+    group_role_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
+    group_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
+    user_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
 
     try:
         # Remove a group role from a user
@@ -472,9 +472,9 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **group_role_id** | **str**|  | 
- **group_id** | **str**|  | 
- **user_id** | **str**|  | 
+ **group_role_id** | **UUID**|  | 
+ **group_id** | **UUID**|  | 
+ **user_id** | **UUID**|  | 
 
 ### Return type
 
@@ -516,10 +516,10 @@ from across.sdk.v1.models.group_role_create import GroupRoleCreate
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -536,8 +536,8 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.GroupRoleApi(api_client)
-    group_role_id = 'group_role_id_example' # str | 
-    group_id = 'group_id_example' # str | 
+    group_role_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
+    group_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
     group_role_create = across.sdk.v1.GroupRoleCreate() # GroupRoleCreate | 
 
     try:
@@ -556,8 +556,8 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **group_role_id** | **str**|  | 
- **group_id** | **str**|  | 
+ **group_role_id** | **UUID**|  | 
+ **group_id** | **UUID**|  | 
  **group_role_create** | [**GroupRoleCreate**](GroupRoleCreate.md)|  | 
 
 ### Return type

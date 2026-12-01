@@ -5,8 +5,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** |  | 
-**telescope_id** | **str** |  | 
+**id** | **UUID** |  | 
+**telescope_id** | **UUID** |  | 
 **cron** | **str** |  | 
 **schedule_status** | [**ScheduleStatus**](ScheduleStatus.md) |  | 
 

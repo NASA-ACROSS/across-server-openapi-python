@@ -9,7 +9,7 @@ Name | Type | Description | Notes
 **first_name** | **str** |  | 
 **last_name** | **str** |  | 
 **email** | **str** |  | 
-**id** | **str** |  | 
+**id** | **UUID** |  | 
 
 ## Example
 

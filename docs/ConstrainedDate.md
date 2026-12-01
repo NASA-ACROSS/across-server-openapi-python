@@ -8,7 +8,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **datetime** | **datetime** |  | 
 **constraint** | [**ConstraintType**](ConstraintType.md) |  | 
-**observatory_id** | **str** |  | 
+**observatory_id** | **UUID** |  | 
 
 ## Example
 

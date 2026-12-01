@@ -1,14 +1,15 @@
 # JointVisibilityResult
 
-A Pydantic model class representing the joint visibility calculation parameters.  This class is used for joint visibility calculations in the ACROSS SSA system.  Parameters ---------- instrument_ids: list[UUID]     List of instrument IDs to check visibility against visibility_windows: list[VisibilityWindow]     List of joint visibility windows for all the instruments observatory_visibility_windows: dict[UUID, list[VisibilityWindow]]     Dictionary mapping instrument IDs to their respective visibility windows
+A Pydantic model class representing the joint visibility calculation parameters.  This class is used for joint visibility calculations in the ACROSS SSA system.  Parameters ---------- instrument_ids: list[UUID]     List of instrument IDs to check visibility against visibility_windows: list[VisibilityWindow]     List of joint visibility windows for all the instruments observatory_visibility_windows: dict[UUID, list[VisibilityWindow]]     Dictionary mapping instrument IDs to their respective visibility windows warnings: str     Optional warnings regarding the joint visibility calculation results
 
 ## Properties
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**instrument_ids** | **List[str]** |  | 
+**instrument_ids** | **List[UUID]** |  | 
 **visibility_windows** | [**List[VisibilityWindow]**](VisibilityWindow.md) |  | 
 **observatory_visibility_windows** | **Dict[str, List[VisibilityWindow]]** |  | 
+**warnings** | **str** | Optional warnings regarding the joint visibility calculation results | [optional] [default to 'These visibility windows are calculated based on publicly available ephemerides and observatory constraints. As a result, they are rough estimates and will not perfectly reflect the target visibility for each observatory. For detailed visibility windows, we recommend visiting the observatory website or requesting information from the individual science teams.']
 
 ## Example
 

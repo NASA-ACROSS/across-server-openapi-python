@@ -6,7 +6,7 @@ A Pydantic model class representing a created telescope  Notes ----- Inherits fr
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** |  | 
+**id** | **UUID** |  | 
 **created_on** | **datetime** |  | 
 **name** | **str** |  | 
 **short_name** | **str** |  | 

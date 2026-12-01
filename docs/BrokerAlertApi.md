@@ -1,16 +1,16 @@
 # across.sdk.v1.BrokerAlertApi
 
-All URIs are relative to */v1*
+All URIs are relative to */across/api/v1*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**create_broker_alert**](BrokerAlertApi.md#create_broker_alert) | **POST** /broker-alert/ | Create a BrokerAlert
+[**create_broker_alert**](BrokerAlertApi.md#create_broker_alert) | **POST** /broker-alert | Create a BrokerAlert
 [**get_broker_alert**](BrokerAlertApi.md#get_broker_alert) | **GET** /broker-alert/{broker_alert_id} | Read a broker alert
-[**get_broker_alerts**](BrokerAlertApi.md#get_broker_alerts) | **GET** /broker-alert/ | Read broker alert(s)
+[**get_broker_alerts**](BrokerAlertApi.md#get_broker_alerts) | **GET** /broker-alert | Read broker alert(s)
 
 
 # **create_broker_alert**
-> str create_broker_alert(broker_alert_create)
+> UUID create_broker_alert(broker_alert_create)
 
 Create a BrokerAlert
 
@@ -26,10 +26,10 @@ from across.sdk.v1.models.broker_alert_create import BrokerAlertCreate
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -68,7 +68,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-**str**
+**UUID**
 
 ### Authorization
 
@@ -106,10 +106,10 @@ from across.sdk.v1.models.broker_alert import BrokerAlert
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 
@@ -117,7 +117,7 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.BrokerAlertApi(api_client)
-    broker_alert_id = 'broker_alert_id_example' # str | 
+    broker_alert_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
 
     try:
         # Read a broker alert
@@ -135,7 +135,7 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **broker_alert_id** | **str**|  | 
+ **broker_alert_id** | **UUID**|  | 
 
 ### Return type
 
@@ -178,10 +178,10 @@ from across.sdk.v1.models.page_broker_alert import PageBrokerAlert
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 
@@ -195,7 +195,7 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
     broker_name = 'broker_name_example' # str |  (optional)
     data_source = [across.sdk.v1.BrokerAlertDataSource()] # List[BrokerAlertDataSource] |  (optional)
     external_event_id = 'external_event_id_example' # str |  (optional)
-    broker_event_id = 'broker_event_id_example' # str |  (optional)
+    broker_event_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID |  (optional)
     broker_received_before = '2013-10-20T19:20:30+01:00' # datetime |  (optional)
     broker_received_after = '2013-10-20T19:20:30+01:00' # datetime |  (optional)
 
@@ -221,7 +221,7 @@ Name | Type | Description  | Notes
  **broker_name** | **str**|  | [optional] 
  **data_source** | [**List[BrokerAlertDataSource]**](BrokerAlertDataSource.md)|  | [optional] 
  **external_event_id** | **str**|  | [optional] 
- **broker_event_id** | **str**|  | [optional] 
+ **broker_event_id** | **UUID**|  | [optional] 
  **broker_received_before** | **datetime**|  | [optional] 
  **broker_received_after** | **datetime**|  | [optional] 
 

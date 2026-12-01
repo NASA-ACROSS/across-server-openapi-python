@@ -1,11 +1,11 @@
 # across.sdk.v1.BrokerEventApi
 
-All URIs are relative to */v1*
+All URIs are relative to */across/api/v1*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
 [**get_broker_event**](BrokerEventApi.md#get_broker_event) | **GET** /broker-event/{broker_event_id} | Read a broker event
-[**get_broker_events**](BrokerEventApi.md#get_broker_events) | **GET** /broker-event/ | Read broker event(s)
+[**get_broker_events**](BrokerEventApi.md#get_broker_events) | **GET** /broker-event | Read broker event(s)
 
 
 # **get_broker_event**
@@ -24,10 +24,10 @@ from across.sdk.v1.models.broker_event import BrokerEvent
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 
@@ -35,7 +35,7 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.BrokerEventApi(api_client)
-    broker_event_id = 'broker_event_id_example' # str | 
+    broker_event_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
 
     try:
         # Read a broker event
@@ -53,7 +53,7 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **broker_event_id** | **str**|  | 
+ **broker_event_id** | **UUID**|  | 
 
 ### Return type
 
@@ -95,10 +95,10 @@ from across.sdk.v1.models.page_broker_event import PageBrokerEvent
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 

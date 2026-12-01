@@ -5,7 +5,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** |  | 
+**id** | **UUID** |  | 
 **group** | [**GroupRead**](GroupRead.md) |  | 
 **receiver** | [**UserInfo**](UserInfo.md) |  | 
 **sender** | [**UserInfo**](UserInfo.md) |  | 

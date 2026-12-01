@@ -1,6 +1,6 @@
 # across.sdk.v1.GroupInviteApi
 
-All URIs are relative to */v1*
+All URIs are relative to */across/api/v1*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
@@ -26,10 +26,10 @@ import across.sdk.v1
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -46,8 +46,8 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.GroupInviteApi(api_client)
-    invite_id = 'invite_id_example' # str | 
-    group_id = 'group_id_example' # str | 
+    invite_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
+    group_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
 
     try:
         # Delete a group invite
@@ -63,8 +63,8 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **invite_id** | **str**|  | 
- **group_id** | **str**|  | 
+ **invite_id** | **UUID**|  | 
+ **group_id** | **UUID**|  | 
 
 ### Return type
 
@@ -90,7 +90,7 @@ void (empty response body)
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **get_invite**
-> GroupInvite get_invite(group_id, invite_id)
+> AcrossServerRoutesV1GroupInviteSchemasGroupInvite get_invite(group_id, invite_id)
 
 Read a group invite
 
@@ -102,14 +102,14 @@ Read a single group invite by ID
 
 ```python
 import across.sdk.v1
-from across.sdk.v1.models.group_invite import GroupInvite
+from across.sdk.v1.models.across_server_routes_v1_group_invite_schemas_group_invite import AcrossServerRoutesV1GroupInviteSchemasGroupInvite
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -126,8 +126,8 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.GroupInviteApi(api_client)
-    group_id = 'group_id_example' # str | 
-    invite_id = 'invite_id_example' # str | 
+    group_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
+    invite_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
 
     try:
         # Read a group invite
@@ -145,12 +145,12 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **group_id** | **str**|  | 
- **invite_id** | **str**|  | 
+ **group_id** | **UUID**|  | 
+ **invite_id** | **UUID**|  | 
 
 ### Return type
 
-[**GroupInvite**](GroupInvite.md)
+[**AcrossServerRoutesV1GroupInviteSchemasGroupInvite**](AcrossServerRoutesV1GroupInviteSchemasGroupInvite.md)
 
 ### Authorization
 
@@ -172,7 +172,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **get_invites**
-> List[GroupInvite] get_invites(group_id)
+> List[AcrossServerRoutesV1GroupInviteSchemasGroupInvite] get_invites(group_id)
 
 Read group invites
 
@@ -184,14 +184,14 @@ Read all group invites for a group
 
 ```python
 import across.sdk.v1
-from across.sdk.v1.models.group_invite import GroupInvite
+from across.sdk.v1.models.across_server_routes_v1_group_invite_schemas_group_invite import AcrossServerRoutesV1GroupInviteSchemasGroupInvite
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -208,7 +208,7 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.GroupInviteApi(api_client)
-    group_id = 'group_id_example' # str | 
+    group_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
 
     try:
         # Read group invites
@@ -226,11 +226,11 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **group_id** | **str**|  | 
+ **group_id** | **UUID**|  | 
 
 ### Return type
 
-[**List[GroupInvite]**](GroupInvite.md)
+[**List[AcrossServerRoutesV1GroupInviteSchemasGroupInvite]**](AcrossServerRoutesV1GroupInviteSchemasGroupInvite.md)
 
 ### Authorization
 
@@ -252,7 +252,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **send_invite**
-> GroupInvite send_invite(group_id, group_invite_create)
+> AcrossServerRoutesV1GroupInviteSchemasGroupInvite send_invite(group_id, group_invite_create)
 
 Create and send a group invite
 
@@ -264,15 +264,15 @@ Create and send a group invite to a user
 
 ```python
 import across.sdk.v1
-from across.sdk.v1.models.group_invite import GroupInvite
+from across.sdk.v1.models.across_server_routes_v1_group_invite_schemas_group_invite import AcrossServerRoutesV1GroupInviteSchemasGroupInvite
 from across.sdk.v1.models.group_invite_create import GroupInviteCreate
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -289,7 +289,7 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.GroupInviteApi(api_client)
-    group_id = 'group_id_example' # str | 
+    group_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
     group_invite_create = across.sdk.v1.GroupInviteCreate() # GroupInviteCreate | 
 
     try:
@@ -308,12 +308,12 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **group_id** | **str**|  | 
+ **group_id** | **UUID**|  | 
  **group_invite_create** | [**GroupInviteCreate**](GroupInviteCreate.md)|  | 
 
 ### Return type
 
-[**GroupInvite**](GroupInvite.md)
+[**AcrossServerRoutesV1GroupInviteSchemasGroupInvite**](AcrossServerRoutesV1GroupInviteSchemasGroupInvite.md)
 
 ### Authorization
 

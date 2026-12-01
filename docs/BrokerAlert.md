@@ -6,12 +6,12 @@ A Pydantic model class representing a BrokerAlert in the ACROSS system.  Paramet
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** |  | 
+**id** | **UUID** |  | 
 **status** | [**BrokerAlertStatus**](BrokerAlertStatus.md) |  | 
 **broker_name** | **str** |  | 
 **data_source** | [**BrokerAlertDataSource**](BrokerAlertDataSource.md) |  | 
 **external_event_id** | **str** |  | 
-**broker_event_id** | **str** |  | 
+**broker_event_id** | **UUID** |  | 
 **broker_received_on** | **datetime** |  | 
 **payload** | **Dict[str, object]** |  | 
 

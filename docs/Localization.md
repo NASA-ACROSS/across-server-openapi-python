@@ -10,9 +10,9 @@ Name | Type | Description | Notes
 **dec** | **float** |  | [optional] 
 **contours** | [**List[LocalizationContourBase]**](LocalizationContourBase.md) |  | [optional] 
 **probability_enclosed** | **float** |  | [optional] 
-**id** | **str** |  | 
-**broker_event_id** | **str** |  | 
-**broker_alert_id** | **str** |  | 
+**id** | **UUID** |  | 
+**broker_event_id** | **UUID** |  | 
+**broker_alert_id** | **UUID** |  | 
 
 ## Example
 

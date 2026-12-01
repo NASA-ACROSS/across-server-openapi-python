@@ -9,10 +9,10 @@ Name | Type | Description | Notes
 **first_name** | **str** |  | 
 **last_name** | **str** |  | 
 **email** | **str** |  | 
-**id** | **str** |  | 
+**id** | **UUID** |  | 
 **groups** | [**List[AcrossServerRoutesV1UserSchemasGroup]**](AcrossServerRoutesV1UserSchemasGroup.md) |  | 
 **roles** | [**List[RoleBase]**](RoleBase.md) |  | 
-**group_roles** | [**List[GroupRole]**](GroupRole.md) |  | 
+**group_roles** | [**List[AcrossServerRoutesV1UserSchemasGroupRole]**](AcrossServerRoutesV1UserSchemasGroupRole.md) |  | 
 **received_invites** | [**List[AcrossServerRoutesV1UserSchemasGroupInvite]**](AcrossServerRoutesV1UserSchemasGroupInvite.md) |  | 
 
 ## Example

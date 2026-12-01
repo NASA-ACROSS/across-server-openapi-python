@@ -1,11 +1,10 @@
 # across.sdk.v1.GroupApi
 
-All URIs are relative to */v1*
+All URIs are relative to */across/api/v1*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
 [**get_group**](GroupApi.md#get_group) | **GET** /group/{group_id} | Read a group
-[**get_many_group_get**](GroupApi.md#get_many_group_get) | **GET** /group/ | Read groups
 [**remove_user**](GroupApi.md#remove_user) | **DELETE** /group/{group_id}/user/{user_id} | Remove a user from a group
 
 
@@ -26,10 +25,10 @@ from across.sdk.v1.models.across_server_routes_v1_group_schemas_group import Acr
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -46,7 +45,7 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.GroupApi(api_client)
-    group_id = 'group_id_example' # str | 
+    group_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
 
     try:
         # Read a group
@@ -64,7 +63,7 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **group_id** | **str**|  | 
+ **group_id** | **UUID**|  | 
 
 ### Return type
 
@@ -89,71 +88,6 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **get_many_group_get**
-> List[AcrossServerRoutesV1GroupSchemasGroup] get_many_group_get()
-
-Read groups
-
-Read many groups
-
-### Example
-
-
-```python
-import across.sdk.v1
-from across.sdk.v1.models.across_server_routes_v1_group_schemas_group import AcrossServerRoutesV1GroupSchemasGroup
-from across.sdk.v1.rest import ApiException
-from pprint import pprint
-
-# Defining the host is optional and defaults to /v1
-# See configuration.py for a list of all supported configuration parameters.
-configuration = across.sdk.v1.Configuration(
-    host = "/v1"
-)
-
-
-# Enter a context with an instance of the API client
-with across.sdk.v1.ApiClient(configuration) as api_client:
-    # Create an instance of the API class
-    api_instance = across.sdk.v1.GroupApi(api_client)
-
-    try:
-        # Read groups
-        api_response = api_instance.get_many_group_get()
-        print("The response of GroupApi->get_many_group_get:\n")
-        pprint(api_response)
-    except Exception as e:
-        print("Exception when calling GroupApi->get_many_group_get: %s\n" % e)
-```
-
-
-
-### Parameters
-
-This endpoint does not need any parameter.
-
-### Return type
-
-[**List[AcrossServerRoutesV1GroupSchemasGroup]**](AcrossServerRoutesV1GroupSchemasGroup.md)
-
-### Authorization
-
-No authorization required
-
-### HTTP request headers
-
- - **Content-Type**: Not defined
- - **Accept**: application/json
-
-### HTTP response details
-
-| Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Successful Response |  -  |
-**404** | The group does not exist. |  -  |
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
 # **remove_user**
 > remove_user(user_id, group_id)
 
@@ -170,10 +104,10 @@ import across.sdk.v1
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -190,8 +124,8 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.GroupApi(api_client)
-    user_id = 'user_id_example' # str | 
-    group_id = 'group_id_example' # str | 
+    user_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
+    group_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
 
     try:
         # Remove a user from a group
@@ -207,8 +141,8 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **user_id** | **str**|  | 
- **group_id** | **str**|  | 
+ **user_id** | **UUID**|  | 
+ **group_id** | **UUID**|  | 
 
 ### Return type
 

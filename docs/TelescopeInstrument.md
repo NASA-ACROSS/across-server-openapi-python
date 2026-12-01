@@ -6,7 +6,7 @@ A Pydantic model class representing a created Instrument for the Telescope Endpo
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** |  | 
+**id** | **UUID** |  | 
 **created_on** | **datetime** |  | 
 **name** | **str** |  | 
 **short_name** | **str** |  | 
@@ -16,6 +16,8 @@ Name | Type | Description | Notes
 **constraints** | **List[Dict[str, object]]** |  | [optional] 
 **visibility_type** | [**VisibilityType**](VisibilityType.md) |  | [optional] 
 **observation_strategy** | [**ObservationStrategy**](ObservationStrategy.md) |  | [optional] 
+**is_observation_request_enabled** | **bool** |  | 
+**settings** | [**List[Setting]**](Setting.md) |  | [optional] 
 
 ## Example
 

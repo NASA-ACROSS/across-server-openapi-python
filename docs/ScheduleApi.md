@@ -1,18 +1,18 @@
 # across.sdk.v1.ScheduleApi
 
-All URIs are relative to */v1*
+All URIs are relative to */across/api/v1*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
 [**create_many_schedules**](ScheduleApi.md#create_many_schedules) | **POST** /schedule/bulk | Create many Schedules
-[**create_schedule**](ScheduleApi.md#create_schedule) | **POST** /schedule/ | Create a Schedule
+[**create_schedule**](ScheduleApi.md#create_schedule) | **POST** /schedule | Create a Schedule
 [**get_schedule**](ScheduleApi.md#get_schedule) | **GET** /schedule/{schedule_id} | Read a schedule
-[**get_schedules**](ScheduleApi.md#get_schedules) | **GET** /schedule/ | Read schedule(s)
+[**get_schedules**](ScheduleApi.md#get_schedules) | **GET** /schedule | Read schedule(s)
 [**get_schedules_history**](ScheduleApi.md#get_schedules_history) | **GET** /schedule/history | Read schedule(s)
 
 
 # **create_many_schedules**
-> List[str] create_many_schedules(schedule_create_many)
+> List[Optional[UUID]] create_many_schedules(schedule_create_many)
 
 Create many Schedules
 
@@ -28,10 +28,10 @@ from across.sdk.v1.models.schedule_create_many import ScheduleCreateMany
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -70,7 +70,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-**List[str]**
+**List[Optional[UUID]]**
 
 ### Authorization
 
@@ -92,7 +92,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **create_schedule**
-> str create_schedule(schedule_create)
+> UUID create_schedule(schedule_create)
 
 Create a Schedule
 
@@ -108,10 +108,10 @@ from across.sdk.v1.models.schedule_create import ScheduleCreate
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 # The client must configure the authentication and authorization parameters
@@ -150,7 +150,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-**str**
+**UUID**
 
 ### Authorization
 
@@ -188,10 +188,10 @@ from across.sdk.v1.models.schedule import Schedule
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 
@@ -199,7 +199,7 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.ScheduleApi(api_client)
-    schedule_id = 'schedule_id_example' # str | 
+    schedule_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
     include_observations = False # bool |  (optional) (default to False)
     include_observations_footprints = False # bool |  (optional) (default to False)
 
@@ -219,7 +219,7 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **schedule_id** | **str**|  | 
+ **schedule_id** | **UUID**|  | 
  **include_observations** | **bool**|  | [optional] [default to False]
  **include_observations_footprints** | **bool**|  | [optional] [default to False]
 
@@ -259,15 +259,13 @@ Read most recent schedules based on query params
 ```python
 import across.sdk.v1
 from across.sdk.v1.models.page_schedule import PageSchedule
-from across.sdk.v1.models.schedule_fidelity import ScheduleFidelity
-from across.sdk.v1.models.schedule_status import ScheduleStatus
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 
@@ -283,9 +281,9 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
     external_id = 'external_id_example' # str |  (optional)
     fidelity = across.sdk.v1.ScheduleFidelity() # ScheduleFidelity |  (optional)
     created_on = '2013-10-20T19:20:30+01:00' # datetime |  (optional)
-    observatory_ids = [] # List[Optional[str]] |  (optional) (default to [])
+    observatory_ids = [] # List[Optional[UUID]] |  (optional) (default to [])
     observatory_names = [] # List[Optional[str]] |  (optional) (default to [])
-    telescope_ids = [] # List[Optional[str]] |  (optional) (default to [])
+    telescope_ids = [] # List[Optional[UUID]] |  (optional) (default to [])
     telescope_names = [] # List[Optional[str]] |  (optional) (default to [])
     name = 'name_example' # str |  (optional)
     include_observations = False # bool |  (optional) (default to False)
@@ -315,9 +313,9 @@ Name | Type | Description  | Notes
  **external_id** | **str**|  | [optional] 
  **fidelity** | [**ScheduleFidelity**](.md)|  | [optional] 
  **created_on** | **datetime**|  | [optional] 
- **observatory_ids** | [**List[Optional[str]]**](str.md)|  | [optional] [default to []]
+ **observatory_ids** | [**List[Optional[UUID]]**](UUID.md)|  | [optional] [default to []]
  **observatory_names** | [**List[Optional[str]]**](str.md)|  | [optional] [default to []]
- **telescope_ids** | [**List[Optional[str]]**](str.md)|  | [optional] [default to []]
+ **telescope_ids** | [**List[Optional[UUID]]**](UUID.md)|  | [optional] [default to []]
  **telescope_names** | [**List[Optional[str]]**](str.md)|  | [optional] [default to []]
  **name** | **str**|  | [optional] 
  **include_observations** | **bool**|  | [optional] [default to False]
@@ -359,15 +357,13 @@ Read many recent schedules based on query params
 ```python
 import across.sdk.v1
 from across.sdk.v1.models.page_schedule import PageSchedule
-from across.sdk.v1.models.schedule_fidelity import ScheduleFidelity
-from across.sdk.v1.models.schedule_status import ScheduleStatus
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 
@@ -383,9 +379,9 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
     external_id = 'external_id_example' # str |  (optional)
     fidelity = across.sdk.v1.ScheduleFidelity() # ScheduleFidelity |  (optional)
     created_on = '2013-10-20T19:20:30+01:00' # datetime |  (optional)
-    observatory_ids = [] # List[Optional[str]] |  (optional) (default to [])
+    observatory_ids = [] # List[Optional[UUID]] |  (optional) (default to [])
     observatory_names = [] # List[Optional[str]] |  (optional) (default to [])
-    telescope_ids = [] # List[Optional[str]] |  (optional) (default to [])
+    telescope_ids = [] # List[Optional[UUID]] |  (optional) (default to [])
     telescope_names = [] # List[Optional[str]] |  (optional) (default to [])
     name = 'name_example' # str |  (optional)
     include_observations = False # bool |  (optional) (default to False)
@@ -415,9 +411,9 @@ Name | Type | Description  | Notes
  **external_id** | **str**|  | [optional] 
  **fidelity** | [**ScheduleFidelity**](.md)|  | [optional] 
  **created_on** | **datetime**|  | [optional] 
- **observatory_ids** | [**List[Optional[str]]**](str.md)|  | [optional] [default to []]
+ **observatory_ids** | [**List[Optional[UUID]]**](UUID.md)|  | [optional] [default to []]
  **observatory_names** | [**List[Optional[str]]**](str.md)|  | [optional] [default to []]
- **telescope_ids** | [**List[Optional[str]]**](str.md)|  | [optional] [default to []]
+ **telescope_ids** | [**List[Optional[UUID]]**](UUID.md)|  | [optional] [default to []]
  **telescope_names** | [**List[Optional[str]]**](str.md)|  | [optional] [default to []]
  **name** | **str**|  | [optional] 
  **include_observations** | **bool**|  | [optional] [default to False]

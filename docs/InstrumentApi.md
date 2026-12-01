@@ -1,11 +1,11 @@
 # across.sdk.v1.InstrumentApi
 
-All URIs are relative to */v1*
+All URIs are relative to */across/api/v1*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
 [**get_instrument**](InstrumentApi.md#get_instrument) | **GET** /instrument/{instrument_id} | Read an instrument
-[**get_instruments**](InstrumentApi.md#get_instruments) | **GET** /instrument/ | Read instruments(s)
+[**get_instruments**](InstrumentApi.md#get_instruments) | **GET** /instrument | Read instruments(s)
 
 
 # **get_instrument**
@@ -24,10 +24,10 @@ from across.sdk.v1.models.instrument import Instrument
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 
@@ -35,7 +35,7 @@ configuration = across.sdk.v1.Configuration(
 with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.InstrumentApi(api_client)
-    instrument_id = 'instrument_id_example' # str | 
+    instrument_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID | 
 
     try:
         # Read an instrument
@@ -53,7 +53,7 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **instrument_id** | **str**|  | 
+ **instrument_id** | **UUID**|  | 
 
 ### Return type
 
@@ -94,10 +94,10 @@ from across.sdk.v1.models.instrument import Instrument
 from across.sdk.v1.rest import ApiException
 from pprint import pprint
 
-# Defining the host is optional and defaults to /v1
+# Defining the host is optional and defaults to /across/api/v1
 # See configuration.py for a list of all supported configuration parameters.
 configuration = across.sdk.v1.Configuration(
-    host = "/v1"
+    host = "/across/api/v1"
 )
 
 
@@ -106,7 +106,7 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = across.sdk.v1.InstrumentApi(api_client)
     name = 'name_example' # str |  (optional)
-    telescope_id = 'telescope_id_example' # str |  (optional)
+    telescope_id = UUID('38400000-8cf0-11bd-b23e-10b96e4ef00d') # UUID |  (optional)
     telescope_name = 'telescope_name_example' # str |  (optional)
     created_on = '2013-10-20T19:20:30+01:00' # datetime |  (optional)
 
@@ -127,7 +127,7 @@ with across.sdk.v1.ApiClient(configuration) as api_client:
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **name** | **str**|  | [optional] 
- **telescope_id** | **str**|  | [optional] 
+ **telescope_id** | **UUID**|  | [optional] 
  **telescope_name** | **str**|  | [optional] 
  **created_on** | **datetime**|  | [optional] 
 

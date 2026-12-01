@@ -5,7 +5,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** |  | 
+**id** | **UUID** |  | 
 **first_name** | **str** |  | 
 **last_name** | **str** |  | 
 **username** | **str** |  | 

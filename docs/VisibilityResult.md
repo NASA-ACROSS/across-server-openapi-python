@@ -6,8 +6,9 @@ A Pydantic model class representing the visibility calculation parameters.  This
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**instrument_id** | **str** |  | 
+**instrument_id** | **UUID** |  | 
 **visibility_windows** | [**List[VisibilityWindow]**](VisibilityWindow.md) |  | 
+**warnings** | **str** | Optional warnings regarding the visibility calculation results | [optional] [default to 'These visibility windows are calculated based on publicly available ephemerides and observatory constraints. As a result, they are rough estimates and will not perfectly reflect the target visibility for each observatory. For detailed visibility windows, we recommend visiting the observatory website or requesting information from the individual science teams.']
 
 ## Example
 
